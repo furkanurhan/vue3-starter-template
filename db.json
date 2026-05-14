@@ -1,0 +1,6 @@
+{
+  "users": [
+    { "id": 1, "name": "Furkan Urhan", "email": "furkan@example.com", "role": "admin" }
+  ],
+  "posts": []
+}
